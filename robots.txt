@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dieguinhogaragetallerplanxaipintura.vilanovailageltru.info/sitemap.xml
+Sitemap: https://dieguinho-garage-taller-planxa-i-pintura.vilanovailageltru.info/sitemap.xml

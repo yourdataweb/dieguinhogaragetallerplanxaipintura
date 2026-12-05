@@ -1,6 +1,6 @@
 # Dieguinho Garage (Taller Planxa i Pintura)
 
-> Taller a Av. Terrosa, 10, Vilanova i la Geltrú. Dieguinho Garage (Taller Planxa i Pintura), amb atenció directa i telèfon de contacte.
+> Taller a Av. Terrosa, 10, , Vilanova i la Geltrú. Dieguinho Garage (Taller Planxa i Pintura), amb atenció directa i telèfon de contacte.
 
 Taller · Vilanova i la Geltrú.
 
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://dieguinhogaragetallerplanxaipintura.vilanovailageltru.info/) — default
-- [Español](https://dieguinhogaragetallerplanxaipintura.vilanovailageltru.info/es/)
-- [English](https://dieguinhogaragetallerplanxaipintura.vilanovailageltru.info/en/)
+- [Català](https://dieguinho-garage-taller-planxa-i-pintura.vilanovailageltru.info/) — default
+- [Español](https://dieguinho-garage-taller-planxa-i-pintura.vilanovailageltru.info/es/)
+- [English](https://dieguinho-garage-taller-planxa-i-pintura.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://dieguinhogaragetallerplanxaipintura.vilanovailageltru.info
-- Sitemap: https://dieguinhogaragetallerplanxaipintura.vilanovailageltru.info/sitemap.xml
+- Home: https://dieguinho-garage-taller-planxa-i-pintura.vilanovailageltru.info
+- Sitemap: https://dieguinho-garage-taller-planxa-i-pintura.vilanovailageltru.info/sitemap.xml
